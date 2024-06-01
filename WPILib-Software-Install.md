@@ -14,7 +14,7 @@ https://firstfrc.blob.core.windows.net/frc2020/Radio/FRC_Radio_Configuration_20_
 Libraries
 Use this link to install the CTRE libraries: https://github.com/CrossTheRoadElec/Phoenix-Releases/releases
 
-Use this link to ins[CrossTheRoadElec/Phoenix-Releases](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)tall the library for the Navx: https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
+Use this link to install the library for the Navx: [CrossTheRoadElec/Phoenix-Releases](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
 
 Instructions for adding libraries to project in WPILib: https://docs.wpilib.org/en/latest/docs/software/vscode-overview/3rd-party-libraries.html
 
