@@ -13,7 +13,8 @@ CTRE Libraries:
 Use [this](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases) to install the CTRE libraries.
 
 NAVX Libraries:
-Use [this](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
+Use [this](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)
+https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
 
 Adding libraries to WPILib:
 Instructions for adding libraries to project in WPILib: https://docs.wpilib.org/en/latest/docs/software/vscode-overview/3rd-party-libraries.html
