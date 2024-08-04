@@ -5,6 +5,7 @@ Check which version of Windows you have [here](https://support.microsoft.com/en-
 Install Notepad++ [here](https://notepad-plus-plus.org/downloads/)
 
 Install git bash [here](https://git-scm.com/downloads). Keep all default options except for making Notepad++ your default editor.
+
 ![image](https://github.com/frc-team-3341/wiki/assets/104288793/1bf5af4f-6614-4421-b632-0ae96897c719)
 
 
