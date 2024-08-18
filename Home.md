@@ -5,9 +5,9 @@ This wiki contains all of the information you need to know for setting up your p
 1. **Software set up**
    * [Git](https://github.com/frc-team-3341/wiki/wiki/Git-Software)
    * [WPILib](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install)
-   * Shuffleboard
-   * Phoenix Tuner
-   * REV Hardware Client
+   * [Shuffleboard](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#shuffleboard)
+   * [Phoenix Tuner](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#phoenix-tuner)
+   * [REV Hardware Client](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#rev-hardware-client)
 2. **WPILIB Reference**
    * Commands vs Subsystems
    * Hardware interfacing
