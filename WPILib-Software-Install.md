@@ -31,7 +31,7 @@ Phoenix Tuner is the software that allows us to view and set CAN Ids on our robo
 Download Phoenix Tuner X for Windows [Here](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/index.html)
 
 ## Rev Hardware Client
-REV Hardware Client allows us to check the status of Rev Sparkmaxes, reseting possible faults, and viewing their ids
+REV Hardware Client allows us to check the status of Rev SPARK MAXES, reseting possible faults, and viewing their ids
 
 Download Rev Hardware Client for Windows[Here](https://docs.revrobotics.com/rev-hardware-client)
 
