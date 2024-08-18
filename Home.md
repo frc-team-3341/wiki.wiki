@@ -14,5 +14,5 @@ This wiki contains all of the information you need to know for setting up your p
       * Encoders
       * Limit Switches
       * Controllers
-3. **O16 Git Protocol**
+3. [**O16 Git Protocol**](https://github.com/frc-team-3341/wiki/wiki/Option-16-Github-Protocol)
 
