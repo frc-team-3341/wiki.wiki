@@ -9,10 +9,10 @@ This wiki contains all of the information you need to know for setting up your p
    * [Phoenix Tuner](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#phoenix-tuner)
    * [REV Hardware Client](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#rev-hardware-client)
 2. **WPILIB Reference**
-   * Commands vs Subsystems
-   * Hardware interfacing
-      * Encoders
-      * Limit Switches
-      * Controllers
+   * [Commands vs Subsystems](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#commands-vs-subsystems)
+   * [Hardware interfacing](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#hardware-interfacing)
+      * [Encoders](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#encoders)
+      * [Limit Switches](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#limit-switches)
+      * [Controllers](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#controllers)
 3. [**O16 Git Protocol**](https://github.com/frc-team-3341/wiki/wiki/Option-16-Github-Protocol)
 
