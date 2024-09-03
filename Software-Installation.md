@@ -9,12 +9,11 @@ Follow [this](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-ga
 
 Radio: Use [this](https://firstfrc.blob.core.windows.net/frc2020/Radio/FRC_Radio_Configuration_20_0_0.zip) Radio Configuration tool for the old (white) radios
 
-CTRE Libraries:
+CTRE Libraries (vendordeps):
 Use [this](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases) to install the CTRE libraries.
 
-NAVX Libraries:
+NAVX Libraries (vendordeps):
 Use [this](https://dev.studica.com/releases/2024/NavX.json)
-
 
 Adding libraries to WPILib:
 Instructions for adding libraries to project in WPILib: https://docs.wpilib.org/en/latest/docs/software/vscode-overview/3rd-party-libraries.html
