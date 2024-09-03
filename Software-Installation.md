@@ -30,5 +30,5 @@ Download Phoenix Tuner X for Windows [Here](https://v6.docs.ctr-electronics.com/
 ## Rev Hardware Client
 REV Hardware Client allows us to check the status of Rev SPARK MAXES, reseting possible faults, and viewing their ids
 
-Download Rev Hardware Client for Windows[Here](https://docs.revrobotics.com/rev-hardware-client)
+Download Rev Hardware Client for Windows [Here](https://docs.revrobotics.com/rev-hardware-client)
 
