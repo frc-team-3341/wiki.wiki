@@ -15,8 +15,7 @@ Radio: Use [this](https://firstfrc.blob.core.windows.net/frc2020/Radio/FRC_Radio
 
 [NAVX Vendor Libraries](https://dev.studica.com/releases/2024/NavX.json)
 
-Adding libraries to WPILib:
-Instructions for adding libraries to project in WPILib: https://docs.wpilib.org/en/latest/docs/software/vscode-overview/3rd-party-libraries.html
+Adding vendor libraries to a WPILib Project: [Instructions](https://docs.wpilib.org/en/latest/docs/software/vscode-overview/3rd-party-libraries.html)
 
 ## Shuffleboard
 Software used for logging/viewing various data stats from our robot
