@@ -6,10 +6,14 @@
 
 **Commands:** Commands allow you to combine multiple subsystems if needed, but are mainly used to implement a function of the robot. For example, actually controlling the drivetrain, via autonomous control or a physical controller would be done through a command which relys on the information from the subsystem as well as expanded logic.
 
-## Hardware Interfacing
-The following will explain with words (and some code snippets), how to connect to various parts of the robots hardware with code
+## Documentation Quick Links
 
 [CTRE Documentation](https://api.ctr-electronics.com/phoenix/release/java/)
+
+[WPILIB Documentation](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html)
+
+## Hardware Interfacing
+The following will explain with words (and some code snippets), how to connect to various parts of the robots hardware with code
 
 ### Encoders
 When configuring your talons, you can access the encoders by calling [`configSelectedFeedbackSensor();`]((https://store.ctr-electronics.com/content/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_talon_f_x.html?srsltid=AfmBOooopU1LwC75blwS4Y_A4eGrxLWm19lRubaJJzRg_c5R4r-_hWsm#aab7da0d16f37575e16c9a9ed6e7ba728)) on the talons.
@@ -31,3 +35,7 @@ For initializing a limit switch, call [`configReverseLimitSwitchSource()`](https
 Calling `TALON.isRevLimitSwitchClosed()` or `TALON.isFwdLimitSwitchClosed()` can get limit switch information
 
 ### Controllers
+
+The old Logitech controllers can be configured as a `Joystick(port)` object.
+
+You can call `JOYSTICK.getRawAxis(axisNum)` to get controller input information
