@@ -1,7 +1,8 @@
 # Software Install
 
 ## WPILib Installation:
-Follow [this](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) guide to install the WPILib software.
+Install WPILIB: [Guide](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) for MacOS and Windows
+
 Serial Code for NI Activation: M83X19602
 
 Overview for downloading all of the necessary software for the FRC competition:
