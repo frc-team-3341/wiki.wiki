@@ -9,6 +9,8 @@
 ## Hardware Interfacing
 The following will explain with words (and some code snippets), how to connect to various parts of the robots hardware with code
 
+[CTRE Documentation](https://api.ctr-electronics.com/phoenix/release/java/)
+
 ### Encoders
 When configuring your talons, you can access the encoders by calling [`configSelectedFeedbackSensor();`]((https://store.ctr-electronics.com/content/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_talon_f_x.html?srsltid=AfmBOooopU1LwC75blwS4Y_A4eGrxLWm19lRubaJJzRg_c5R4r-_hWsm#aab7da0d16f37575e16c9a9ed6e7ba728)) on the talons.
 
