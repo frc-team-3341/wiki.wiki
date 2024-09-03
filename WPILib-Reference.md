@@ -10,6 +10,13 @@
 The following will explain with words (and some code snippets), how to connect to various parts of the robots hardware with code
 
 ### Encoders
+When configuring your talons, you can access the encoders by calling `configSelectedFeedbackSensor(FeedbackDevice.CTRE_MagEncoder_Relative, 0, 10);` (for magnetic encoders) on the talons. The documentation on the method can be seen [here](https://store.ctr-electronics.com/content/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_talon_f_x.html?srsltid=AfmBOooopU1LwC75blwS4Y_A4eGrxLWm19lRubaJJzRg_c5R4r-_hWsm#aab7da0d16f37575e16c9a9ed6e7ba728)
+
+Other useful methods:
+
+[`getSelectedSensorPosition()`](https://store.ctr-electronics.com/content/api/java/html/interfacecom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1_i_motor_controller.html#a5d133443b5901b3c2e8e71909b25e6f9) - Getting encoder information 
+
+[`setSelectedSensorPosition()`](https://store.ctr-electronics.com/content/api/java/html/interfacecom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1_i_motor_controller.html#a3e00b8df6cc58cb9577116ed116998b6) - Setting encoder information
 
 ### Limit Switches
 
