@@ -36,6 +36,8 @@ Calling `TALON.isRevLimitSwitchClosed()` or `TALON.isFwdLimitSwitchClosed()` can
 
 ### Controllers
 
-The old Logitech controllers can be configured as a `Joystick(port)` object.
+The old Logitech controllers can be configured as a [`Joystick()`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Joystick.html) object.
 
-You can call `JOYSTICK.getRawAxis(axisNum)` to get controller input information
+[`JOYSTICK.getRawAxis()`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/GenericHID.html#getRawAxis(int)) - Gets Controller Axis information
+
+[`JOYSTICK.getRawButton()`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/GenericHID.html#getRawButton(int)) - Gets Controller Button information
