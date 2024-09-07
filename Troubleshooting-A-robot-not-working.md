@@ -11,6 +11,10 @@ Turn on the robot.
 If not check battery connection
 ## Do the talon lights blink orange?
 If not check each can bus wire with a multimeter.
+## Does a wifi signal appear?
+Make sure there is a blue light under the power light and an orange light under the wifi light.
+![image](https://github.com/user-attachments/assets/af376e8c-7a09-4e39-829e-4a3d9147e844)
+
 
 # Swerve Chasis
 
