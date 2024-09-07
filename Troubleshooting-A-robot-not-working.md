@@ -14,7 +14,7 @@ If not check each can bus wire with a multimeter.
 
 # Swerve Chasis
 
-#Software Issues
-##I am able to successfully push code through vs code but it shows no robot code in frc driver station.
+# Software Issues
+### I am able to successfully push code through vs code but it shows no robot code in frc driver station.
 Reimage roborio and try again
 TBD
