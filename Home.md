@@ -4,10 +4,10 @@ This wiki contains all of the information you need to know for setting up your p
 ### Table of Contents
 1. **Software set up**
    * [Git](https://github.com/frc-team-3341/wiki/wiki/Git-Software)
-   * [WPILib](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install)
-   * [Shuffleboard](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#shuffleboard)
-   * [Phoenix Tuner](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#phoenix-tuner)
-   * [REV Hardware Client](https://github.com/frc-team-3341/wiki/wiki/WPILib-Software-Install#rev-hardware-client)
+   * [WPILib](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#wpilib-installation)
+   * [Shuffleboard](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#shuffleboard)
+   * [Phoenix Tuner](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#phoenix-tuner)
+   * [REV Hardware Client](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#rev-hardware-client)
 2. **WPILIB Reference**
    * [Commands vs Subsystems](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#commands-vs-subsystems)
    * [Documentation Quick Links](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#documentation-quick-links)
