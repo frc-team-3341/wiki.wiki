@@ -14,7 +14,7 @@
 3. [**O16 Git Protocol**](https://github.com/frc-team-3341/wiki/wiki/Option-16-Github-Protocol)
 4. **Troubleshooting**
    * [Configuring a New Radio](https://github.com/frc-team-3341/wiki/wiki/Configure-New-Radio)
-   * Robot Not Working(https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working)
+   * [Robot Not Working](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working)
        * [Tank Chassis](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#old-tank-drive-chasis)
        * [Swerve](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
        * [Common Software Issues](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
