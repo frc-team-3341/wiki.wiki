@@ -22,3 +22,16 @@ Make sure there is a blue light under the power light and an orange light under 
 ### I am able to successfully push code through vs code but it shows no robot code in frc driver station.
 Reimage roborio and try again
 TBD
+
+### I keep getting gradle errors
+Make sure that the folder you have opened is the one containing your project. You shouldn't have a parent folder opened.
+
+ 
+<img width="244" alt="Screenshot 2025-01-03 at 1 16 42 PM" src="https://github.com/user-attachments/assets/d77fe937-e06b-4d84-b9c0-600ff1525c22" />
+
+This is incorrect
+
+
+<img width="244" alt="Screenshot 2025-01-03 at 1 17 07 PM" src="https://github.com/user-attachments/assets/3a33a203-7ae0-4846-a401-861f6b41b452" />
+
+This is correct
