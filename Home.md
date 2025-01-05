@@ -1,1 +1,25 @@
-Welcome to the wiki wiki!
+## Welcome to the Westview Robotics! 
+This wiki contains all of the information you need to know for setting up your programming environment for robotics, as well as some tips and tricks to get used to the WPILIB API.
+
+### Table of Contents
+1. **Software set up**
+   * [Git](https://github.com/frc-team-3341/wiki/wiki/Git-Software)
+   * [WPILib](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#wpilib-installation)
+   * [Shuffleboard](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#shuffleboard)
+   * [Phoenix Tuner](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#phoenix-tuner)
+   * [REV Hardware Client](https://github.com/frc-team-3341/wiki/wiki/Software-Installation#rev-hardware-client)
+2. **WPILIB Reference**
+   * [Commands vs Subsystems](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#commands-vs-subsystems)
+   * [Documentation Quick Links](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#documentation-quick-links)
+   * [Hardware interfacing](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#hardware-interfacing)
+      * [Encoders](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#encoders)
+      * [Limit Switches](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#limit-switches)
+      * [Controllers](https://github.com/frc-team-3341/wiki/wiki/WPILib-Reference#controllers)
+3. [**O16 Git Protocol**](https://github.com/frc-team-3341/wiki/wiki/Option-16-Github-Protocol)
+4. **Troubleshooting**
+   * [Updating the RoboRIO](https://github.com/frc-team-3341/wiki/wiki/Updating-the-RoboRIO)
+   * [Configuring a New Radio](https://github.com/frc-team-3341/wiki/wiki/Configure-New-Radio)
+   * [Robot Not Working](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working)
+       * [Tank Chassis](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#old-tank-drive-chasis)
+       * [Swerve](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
+       * [Common Software Issues](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
