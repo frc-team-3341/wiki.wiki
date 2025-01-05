@@ -2,11 +2,28 @@
 
 ## Commands vs Subsystems
 
-***
+In recent years, the way Subsystems and Commands have been used in WPILib have changed. Using them the old way is inefficient and can lead to errors and crashes with command loops running too frequently.
 
-**Subsystems:** They represent a physical part of the robot, from the drivetrain, to a mechanism, it is a class that holds all hardware components that are part of the physical component. This is like the talons of the drivetrain part of the subsystem, as well as methods for getting/setting data such as getting encoder ticks, or setting motor power.
+**Subsystems:** Subsystems describe a feature of the robot, ie: a shooter, elevator, or climber. They should initialized the motors and contain methods regarding how they should be controlled. For example: in a shooter subsystem, you would have a method for stopping the motors that would look something like this
 
-**Commands:** Commands allow you to combine multiple subsystems if needed, but are mainly used to implement a function of the robot. For example, actually controlling the drivetrain, via autonomous control or a physical controller would be done through a command which relys on the information from the subsystem as well as expanded logic.
+```java
+public Command stopMotors(){
+   return this.runOnce(()->{
+      flyWheel.set(0);
+   })
+}
+```
+
+You use lambdas to return commands, as in robotContainer, you can easily map a button to this task without a loop repeatedly running checking if a button is pressed. In `robotContainer.java`, you would say something like:
+
+```java
+   controller.x().onTrue(shooter.stopMotors());
+```
+Not only is this more readable, allowing you to better understand what button does what keeping everything together in one file, it is more efficient as explained above.
+
+Some good practices when using this is to be cautious with parameter use, and making methods private if needed, and incorporating frequent error handling throughout your code. To combat the issue with parameter use, instead of making a method to spin to any speed, you could making one to just spin the flywheel up to speed on how fast it should be.
+
+**Commands:** Commands should only be used when combining the functionality of multiple subsystems together.
 
 ## Documentation Quick Links
 
