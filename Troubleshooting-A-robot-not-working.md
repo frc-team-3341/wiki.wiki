@@ -35,3 +35,7 @@ This is incorrect
 <img width="244" alt="Screenshot 2025-01-03 at 1 17 07 PM" src="https://github.com/user-attachments/assets/3a33a203-7ae0-4846-a401-861f6b41b452" />
 
 This is correct
+
+### Gradle "classnotfound" error
+
+Try to reimport the project into your current version of WPILIB. Afterwards you will have to manually import the nescessary vendordeps
