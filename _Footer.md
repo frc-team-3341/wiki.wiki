@@ -1,1 +1,0 @@
-Putting the spark maxes in Recovery mode- push down on the mode hole(say mode next to it) then plug the orange c-cable in the computer and sparkmax(while pushing down on the mode hole, then on rev hardware client you will see it and be able to update, if this doesn't work then retry but with you being in admin mode in rev hardware client.
