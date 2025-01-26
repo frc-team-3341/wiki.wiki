@@ -1,4 +1,3 @@
-# Command based programming:
 
 ## 	What is command based programming?
 - An effective way to structure code that allows users to define robot behaviors while minimizing the amount of repetition logic they must write
