@@ -23,3 +23,7 @@ This wiki contains all of the information you need to know for setting up your p
        * [Tank Chassis](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#old-tank-drive-chasis)
        * [Swerve](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
        * [Common Software Issues](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
+5. **Command Based Programming** 
+   * [What is Command Based Programming?](https://github.com/frc-team-3341/wiki/wiki/What-is-command-based-programming%3F)
+   * [Commands](https://github.com/frc-team-3341/wiki/wiki/Commands)
+   
