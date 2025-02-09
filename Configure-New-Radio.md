@@ -23,5 +23,5 @@ Plug in your pc to the DS port and go to [http://10.33.41.1](http://10.33.41.1/)
 You should be able to connect to your robot under the wifi name FRC-3341 with the password you assigned under WPA key for 2.4ghz access point(option16)
 
 ### Connection Issues
-If you are having trouble connecting to the admin page go to window settings -> network under ip settings click edit. Set these values
+If you are having trouble connecting to the admin page go to window settings -> ethernet -> network under ip settings click edit (windows 10). Set these values
 ![image](https://github.com/user-attachments/assets/aa2a08d6-04ec-4bfc-b8f1-2241f7c0f650)
