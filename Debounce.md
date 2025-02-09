@@ -1,0 +1,12 @@
+- Debouncing a filter used to eliminate unwanted quick on/off cycles.
+cycles are usually due to a sensor error like noise or reflections and not the actual event the sensor is trying to record.
+- To avoid rapid repeated activation, triggers (especially those originating from digital inputs) can be debounced with the WPILib Debouncer class using the debounce method. 
+- It filters the boolean stream so that the output only changes if the input sustains a change for some nominal period.
+- Rising: Transitions from false to true only 
+- Falling: Transitions from true to false only  
+- Both: DEBOUNCES ALL TRANSITIONS 
+- The most common way of combining triggers is to make something happen when all of the triggers are true. There is also or for when either Trigger is true and negated to flip the sense of a trigger. It’s common to use debounce, either to stop a Trigger from flickering or to ensure that the Command doesn’t end too soon.
+- Joysticks and other toggle switches on the Operator Interface (OI) typically do not require software debouncing, as switch bounce is generally three or more orders of magnitude faster than the OI's update rate. 
+- The necessity of using a debouncer depends on the control methods employed.
+- The only downside of this method is that you need two timers: one to check how often to read the button and another to wait after the button's state changes. This helps avoid false signals when the button is pressed or released.
+- Approaches to debouncing for single key and multiple keys is one way: Debounce all inputs at once and not each one independently and it is particularly easy if all the buttons are on 1 port. 
