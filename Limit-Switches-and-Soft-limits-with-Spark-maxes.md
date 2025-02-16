@@ -1,4 +1,4 @@
-###Soft limits 
+### Soft limits 
 **To make soft limits for the spark maxes you first need to make a soft limit config, like this:**
 SoftLimitConfig softLimitConfig = new SoftLimitConfig();
 
