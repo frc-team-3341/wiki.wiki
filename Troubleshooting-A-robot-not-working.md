@@ -45,3 +45,7 @@ Try to reimport the project into your current version of WPILIB. Afterwards you 
 ### How to put the spark maxes in recovery mode
 
 push down on the mode hole(say mode next to it) then plug the orange c-cable in the computer and sparkmax(while pushing down on the mode hole, then on rev hardware client you will see it and be able to update, if this doesn't work then retry but with you being in admin mode in rev hardware client.
+
+#Other Basic Issues
+1. Check Battery Voltage (make sure it's above 11)
+2. Check if you're on the right Alliance
