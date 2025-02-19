@@ -49,3 +49,4 @@ push down on the mode hole(say mode next to it) then plug the orange c-cable in 
 # Other Basic Issues
 1. Check Battery Voltage (make sure it's above 11)
 2. Check if you're on the right Alliance
+3. Check if the robot type is correct (check in constants)
