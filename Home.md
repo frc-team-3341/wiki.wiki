@@ -1,3 +1,4 @@
+## If adding a new page please make sure to edit this table of contents by adding a link the same way the others are listed
 ## Welcome to the Westview Robotics! 
 This wiki contains all of the information you need to know for setting up your programming environment for robotics, as well as some tips and tricks to get used to the WPILIB API.
 
