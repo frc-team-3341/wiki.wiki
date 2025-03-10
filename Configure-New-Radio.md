@@ -1,3 +1,6 @@
+### This uses the 2.4ghz band on the radio which is prone to signal drop off and poor connection at school because of other device interference.
+### Either use a different radio for testing or set up an access point
+
 Wiki for new radios https://frc-radio.vivid-hosting.net/getting-started/usage/programming-your-radio
 Chief Delphi post https://www.chiefdelphi.com/t/2024-champs-radio-at-home/464481
 
