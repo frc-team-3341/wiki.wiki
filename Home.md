@@ -19,6 +19,7 @@ This wiki contains all of the information you need to know for setting up your p
 4. **Troubleshooting**
    * [Updating the RoboRIO](https://github.com/frc-team-3341/wiki/wiki/Updating-the-RoboRIO)
    * [Configuring a New Radio](https://github.com/frc-team-3341/wiki/wiki/Configure-New-Radio)
+   * [Setup Radio in Access Point Mode](https://github.com/frc-team-3341/wiki/wiki/Setup-Radio-in-Access-Point-Mode)
    * [Robot Not Working](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working)
        * [Tank Chassis](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#old-tank-drive-chasis)
        * [Swerve](https://github.com/frc-team-3341/wiki/wiki/Troubleshooting-A-robot-not-working#swerve-chasis)
