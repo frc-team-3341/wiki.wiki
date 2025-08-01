@@ -28,6 +28,11 @@ This wiki contains all of the information you need to know for setting up your p
 5. **Command Based Programming** 
    * [What is Command Based Programming?](https://github.com/frc-team-3341/wiki/wiki/What-is-command-based-programming%3F)
    * [Commands](https://github.com/frc-team-3341/wiki/wiki/Commands)
-6. **Swerve Stuff**
+5. **Button Mapping**
+   * [Changing controllers](https://github.com/frc-team-3341/wiki/wiki/Button-Mapping)
+6. **Intro to Robot Control (I2RC)**
+   * [Pushing code to the robot](https://github.com/frc-team-3341/wiki/wiki/Pushing-code-to-the-robot)
+8. **Advanced Robot Control (ARC)
+9. **Swerve Stuff**
    * [Configuring Swerve](https://github.com/frc-team-3341/wiki/wiki/Configuring-Swerve)
    
