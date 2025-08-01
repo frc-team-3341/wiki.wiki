@@ -24,5 +24,5 @@
    * [Commands](https://github.com/frc-team-3341/wiki/wiki/Commands)
 5. **Button Mapping**
    * [Changing controllers](https://github.com/frc-team-3341/wiki/wiki/Button-Mapping)
-
-   
+6. **Intro to Robot Control**
+   * [Pushing code to the robot](https://github.com/frc-team-3341/wiki/wiki/Pushing-code-to-the-robot)
